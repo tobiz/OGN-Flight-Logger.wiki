@@ -12,5 +12,5 @@ The first development issue was that the python libfap library module caused an 
 
 # Future developments
 The future direction of development is to present the OGN Flight Logger output as a web page.
-Also a potential development is a battery powered logger for remote flight line operations. This would run on a battery powered Raspberry PI with a co-linear array aerial, wifi and web server. This would then give remote access via tablet or smart phone to the active flight log; this is probably a long term objective although most necessary sub-systems have been identified 
+Also a potential development is a battery powered logger for remote flight line operations. This would run on a battery powered Raspberry PI with a co-linear array aerial, wifi and web server. This would then give remote access via tablet or smart phone to the active flight log; this is probably a long term objective although most necessary sub-systems have been identified.
 
